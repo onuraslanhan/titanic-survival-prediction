@@ -21,3 +21,6 @@ Yolcuların demografik bilgileri (yaş, cinsiyet, yolcu sınıfı vb.) dikkate a
 
 ## 📈 Sonuç ve Başarı Oranı
 Model test verileri ile değerlendirilmiş ve yaklaşık **%80 (0.7988)** başarı oranına (`accuracy score`) ulaşılmıştır.
+
+## 🏆 Kaggle Yarışması
+Bu proje, Kaggle'ın resmi "Titanic - Machine Learning from Disaster" yarışmasına gönderilmiştir.
